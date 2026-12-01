@@ -229,7 +229,7 @@ because three small lots and three large ones are not the same risk.
 
 ## What is in this repository
 
-This repository carries the public website, the analyst console, the ingest layer,
+This repository carries public website, the analyst console, the ingest layer,
 the ledger, the decision rules, the report schema and the attack-coverage list. The
 analysis core is not published here yet and will follow with the final release.
 
@@ -304,7 +304,7 @@ Stated up front rather than left to be discovered:
 
 ---
 
-## Documents
+## Document
 
 - [`web/README.md`](web/README.md): the website's layout, local run and deployment
 - [`docs/ui/`](docs/ui): interface screenshots, and how to regenerate them
