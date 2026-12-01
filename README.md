@@ -2,7 +2,7 @@
 
 # PRAMANA
 
-**Checks a defence vision model before it is fielded: the build that will actually run, traced back to the supplier who shipped it**
+**Checks a defence vision model before it is fielded: the build that will actually run, traced back to the supplier who shipped it** 
 
 `pramāṇa` (प्रमाण) · *the means by which valid knowledge is obtained*
 
@@ -314,4 +314,4 @@ Stated up front rather than left to be discovered:
 ## Licence
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
-okay
+
