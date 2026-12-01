@@ -314,3 +314,4 @@ Stated up front rather than left to be discovered:
 ## Licence
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+okay
