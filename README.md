@@ -89,7 +89,7 @@ measurement record.
 
 ![Assessment running](docs/ui/04-assessment-running.jpg)
 
-The stages tick off on the left while the terminal on the right shows what each one
+The stages tick off on the left while terminal on the right shows what each one
 concluded: custody checks, the sealed test set, the precision ladder, localisation,
 supplier evidence, declared limits, the certificate, drift, the decision, the field
 monitor, the ledger and the signed report.
