@@ -115,3 +115,5 @@ DELIBERATELY NOT BUNDLED
     reference-contamination bug: a backbone trained on the procurement corpus makes the
     poisoned shards part of the reference the detector measures deviation from. Our
     backbone is trained in-house on a declared, disjoint public corpus.
+
+yes
